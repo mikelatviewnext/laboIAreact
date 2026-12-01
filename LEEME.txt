@@ -1,0 +1,12 @@
+CENTRO DE DECISIONES — LABORATORIO REACT DEL ALUMNADO
+
+Requisito: Node.js compatible con Vite (20.19+ o 22.12+) y npm.
+1. Descomprime y abre la carpeta Laboratorio_React_Centro_Decisiones en VS Code.
+2. Desde la terminal integrada ejecuta npm ci (requiere acceso al registro npm).
+3. Ejecuta npm run dev y abre la dirección local que aparece en la terminal.
+4. Verás 37 operaciones y un motor de análisis activo.
+5. Sigue las misiones de la guía Word. Detén el servidor con Ctrl+C.
+
+No instales paquetes adicionales durante la actividad. No subas datos reales
+de la empresa. Los datos del proyecto son ficticios. El segundo escenario
+se encuentra en src/data/escenario_final.json y se abre en la última misión.
